@@ -1,0 +1,2 @@
+# Đặt các file frame PNG tại đây khi deploy standalone.
+# Ví dụ: public/assets/char/198.png sẽ được phục vụ tại /assets/char/198.png.
